@@ -17,7 +17,7 @@ if (-not (Test-Path "node_modules")) {
 npm run build:hosting
 if ($LASTEXITCODE -ne 0) { exit 1 }
 
-firebase deploy --only hosting --project ing-web-93d49 --non-interactive
+firebase deploy --only firestore:rules,hosting --project ing-web-93d49 --non-interactive
 if ($LASTEXITCODE -ne 0) { exit 1 }
 
 Write-Host ""
