@@ -23,6 +23,9 @@ npm start -- --port 4201
 
 Requiere el backend en `http://localhost:8001` (proxy `/api`).
 
-## Repositorio backend
+## Repositorios
 
-https://github.com/Pierox123274/ejercicio2-backend
+- Frontend: https://github.com/Pierox123274/ejercicio2-frontend
+- Backend: https://github.com/Pierox123274/ejercicio2-backend
+
+En produccion la app usa el API del backend. Si el API no responde, conecta directamente a Firestore.
